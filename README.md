@@ -31,7 +31,7 @@ The goal of BloomCycle is to make cycle-related information easier to organize a
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/BloomCycle.git
+git clone https://github.com/aindrila-22/BloomCycle.git
 ```
 
 ### 2. Open the project folder
